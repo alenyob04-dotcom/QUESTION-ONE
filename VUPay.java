@@ -6,7 +6,7 @@ package com.mycompany.vupay;
 
 /**
  *
- * @author NDIBAREMA
+ * @author ALENYO
  */
 import java.util.Scanner;
 
